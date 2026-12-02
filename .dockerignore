@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+client/node_modules
+server/node_modules
+
+# Build output
+client/dist
+
+# Git
+.git
+
+# Environment files
+.env
+server/.env
+client/.env
+
+# Optional
+README.md
+.DS_Store
